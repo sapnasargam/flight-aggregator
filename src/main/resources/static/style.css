@@ -1,0 +1,63 @@
+.result-card {
+    border-radius: 10px;
+}
+
+.best-deal {
+    border: 2px solid #198754;
+    background: #f3fff6;
+}
+
+.airline-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+
+.airline-name {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.airline-icon{
+    font-size:26px;
+    margin-right:10px;
+    color:#888;
+}
+.flight-number{
+    font-size:12px;
+    color:#777;
+}
+.badge{
+    font-size:10px;
+}
+
+.route {
+    font-size: 13px;
+    color: gray;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color:#198754;
+}
+
+
+.suggestions {
+    position: absolute;
+    width: 100%;
+    background: white;
+    border: 1px solid #ddd;
+    display: none;
+    z-index: 1000;
+}
+
+.suggestion-item {
+    padding: 8px;
+    cursor: pointer;
+}
+.suggestion-item:hover {
+    background: #f0f0f0;
+}
